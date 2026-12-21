@@ -1,28 +1,33 @@
 # 🍽️ CraveDash — Food Delivery & Restaurant Discovery
 
-**CraveDash** is a clean, responsive front-end web application for discovering top-rated local restaurants and exploring exclusive daily food deals. Designed with a modern card-based layout, it offers an intuitive browsing experience from the hero section down to the branded footer.
+**CraveDash** is a responsive front-end web application developed as part of the **Introduction to Web Technologies (26CSE0106)** course at Chitkara University Institute of Engineering and Technology. It applies core concepts from the course—including semantic HTML5, CSS3 styling, Flexbox/responsive layout, UI/UX principles, and GitHub Pages deployment—to build a modern local restaurant discovery landing page.
 
-## ✨ Features
+## 📚 Course Outcome (CO) Alignment
 
-- **Navigation Bar:** Quick links to **Home**, **Restaurants**, **Offers**, and **Contact**, plus a prominent **Login** button.
-- **Hero Section:** Engaging banner introducing CraveDash with an **Explore Restaurants** call-to-action button.
-- **Popular Restaurants Grid:** A 3-column responsive card layout showcasing 6 local restaurants:
-  - **Royal Spice Tandoor** — Indian • North Indian • Biryani (`★ 4.9`, 25–30 mins, Min: ₹199)
-  - **Napoli Woodfire Oven** — Italian • Neapolitan Pizza • Pasta (`★ 4.7`, 30–35 mins, Min: ₹249)
-  - **Golden Dragon Wok** — Chinese • Dim Sum • Schezwan (`★ 4.6`, 20–25 mins, Min: ₹149)
-  - **Smash Burger Shack** — Fast Food • Burgers • Loaded Fries (`★ 4.8`, 15–20 mins, Min: ₹129)
-  - **Sakura Bento & Sushi** — Japanese • Sushi • Ramen (`★ 4.8`, 35–40 mins, Min: ₹299)
-  - **El Camino Taqueria** — Mexican • Tacos • Burrito Bowls (`★ 4.5`, 25–30 mins, Min: ₹179)
-- **Visual Badges & Ratings:** Overlay tags (*Featured*, *25% OFF*, *Free Delivery*, *20% OFF*, *Buy 1 Get 1*, *15% OFF*), color-coded rating pills, delivery time estimates, and minimum order values.
-- **Footer:** Dark-themed footer featuring the tagline, location (Ludhiana, Punjab), contact details, and copyright notice.
+- **CO2 (HTML5 Structure):** Uses semantic HTML5 elements, headings, paragraphs, images, and hyperlinks to structure the navigation bar, hero section, restaurant cards, and footer.
+- **CO3 (CSS3 Styling & Layout):** Applies CSS selectors, the box model (borders, margins, padding), typography, color-coded rating pills, overlay badges, and Flexbox/grid alignment for the 3-column restaurant layout.
+- **CO4 (Responsive Design):** Incorporates responsive units, viewport settings, and clean visual hierarchy for readability across devices.
+- **CO3 (UI/UX Principles):** Follows minimalist, user-centered design principles with clear feedback, consistent card structures, and prominent call-to-action buttons (**Explore Restaurants**, **Login**).
+- **CO6 (Deployment):** Ready for static website hosting and version control using Git and GitHub Pages.
 
-## 🛠️ Built With
+## ✨ Key Features
 
-- **HTML5** — Semantic structure
-- **CSS3** — Grid layout, responsive styling, badges, and hover effects
+- **Navigation Bar:** Sticky header with brand logo, quick links (*Home*, *Restaurants*, *Offers*, *Contact*), and a **Login** button.
+- **Hero Section:** Introductory banner with tagline and **Explore Restaurants** call-to-action.
+- **Popular Restaurants Grid:** 3-column layout displaying 6 local restaurants (*Royal Spice Tandoor*, *Napoli Woodfire Oven*, *Golden Dragon Wok*, *Smash Burger Shack*, *Sakura Bento & Sushi*, and *El Camino Taqueria*) with images, promotional badges (*Featured*, *25% OFF*, *Free Delivery*, *20% OFF*, *Buy 1 Get 1*, *15% OFF*), star ratings, cuisine tags, delivery times, and minimum order values.
+- **Branded Footer:** Dark-themed footer featuring the tagline, location (Ludhiana, Punjab), contact details, and copyright notice.
 
-## 🚀 Getting Started
+## 🛠️ Technologies Used
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/cravedash.git](https://github.com/your-username/cravedash.git)
+- **HTML5** (Lectures 13–20)
+- **CSS3** (Lectures 28–46)
+- **Git & GitHub Pages** (Lectures 57–60)
+```[cite: 1, 2, 3, 4]
+
+### Commit / PR Description (Aligned with CHO)
+> `Add CraveDash static landing page (HTML5 & CSS3)`
+>
+> Implemented the **CraveDash** restaurant discovery web page as part of **26CSE0106 (Introduction to Web Technologies)**:
+> - Structured the page using semantic HTML5 elements (`header`, `main`, `footer`), images, and hyperlinks (**CO2**, Lectures 13–16).
+> - Styled the sticky navbar, hero banner, 3-column restaurant card grid, rating pills, promotional badges, and dark footer using CSS3, box model properties, and Flexbox/layout techniques (**CO3**, Lectures 28–35).
+> - Applied UI/UX design principles including clear typography, visual hierarchy, consistency, and prominent CTAs (**CO3**, Lectures 21–27).[cite: 1, 2, 3, 4]
